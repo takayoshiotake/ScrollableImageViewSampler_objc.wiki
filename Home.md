@@ -8,3 +8,5 @@
 )](http://mit-license.org)
 
 ScrollableImageViewSampler_objc is code sample for scrolling image view, and is written by Objective-C for iOS.
+
+This sample provides BBScrollableImageView class that extends the UIScrollView class.
