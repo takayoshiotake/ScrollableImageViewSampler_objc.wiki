@@ -1,3 +1,3 @@
-## Welcome to the ScrollableImageViewSampler_objc wiki!
+# ScrollableImageViewSampler_objc
 
-ScrollableImageViewSampler is code sample for scrolling image view.
+ScrollableImageViewSampler_objc is code sample for scrolling image view, and is written by Objective-C for iOS.
